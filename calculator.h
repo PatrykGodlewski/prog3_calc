@@ -24,8 +24,8 @@ signals:
     void displayChanged(QString);
 
 private:
-    int m_lastResult;
-    int m_currentNumber;
+    int m_lastResult; // moze qint64
+    int m_currentNumber; // moze qint64
     bool m_isAdding;
 };
 
